@@ -1,0 +1,234 @@
+@startuml 02-class
+' Диаграмма классов. Состав классов, атрибутов, операций и связей
+' соответствует исходному коду в src/main/java.
+title Диаграмма классов — «Университетская информационная система»
+
+skinparam dpi 160
+skinparam defaultFontName "DejaVu Sans"
+skinparam shadowing false
+skinparam linetype polyline
+skinparam nodesep 25
+skinparam ranksep 45
+skinparam classAttributeIconSize 0
+skinparam classFontStyle bold
+skinparam class {
+  BackgroundColor #FFFFFF
+  BorderColor #4A6FA5
+  HeaderBackgroundColor #E8EEF7
+  FontSize 11
+}
+skinparam note {
+  BackgroundColor #FFF8DC
+  BorderColor #C9B458
+  FontSize 10
+}
+package "model" as modelPkg {
+
+  abstract class Employee {
+    - socialSecurityNumber : String
+    - name : String
+    - email : String
+    + getSocialSecurityNumber() : String
+    + getName() : String
+    + setName(name : String) : void
+    + getEmail() : String
+    + setEmail(email : String) : void
+    + {abstract} getRole() : String
+    + getCard() : String
+  }
+
+  class AdministrativeStaff {
+    - position : String
+    + getPosition() : String
+    + getRole() : String
+    + getCard() : String
+  }
+
+  class ResearchStaff {
+    - researchArea : String
+    - institutes : List<Institute>
+    - participations : List<ProjectParticipation>
+    + getResearchArea() : String
+    + attachTo(institute : Institute) : void
+    + getInstitutes() : List<Institute>
+    + joinProject(project : Project, hours : int) : ProjectParticipation
+    + getParticipations() : List<ProjectParticipation>
+    + getTotalHours() : int
+    ~ addParticipation(participation : ProjectParticipation) : void
+    + getRole() : String
+    + getCard() : String
+  }
+
+  class Lecturer {
+    - courses : List<Course>
+    + teachCourse(course : Course) : void
+    + getCourses() : List<Course>
+    + getWeeklyLoad() : int
+    + getRole() : String
+    + getCard() : String
+  }
+
+  class University {
+    - name : String
+    - faculties : List<Faculty>
+    - employees : List<Employee>
+    - projects : List<Project>
+    - courses : List<Course>
+    + getName() : String
+    + addFaculty(facultyName : String) : Faculty
+    + findFaculty(facultyName : String) : Faculty
+    + getFaculties() : List<Faculty>
+    + addEmployee(employee : Employee) : void
+    + findEmployee(socialSecurityNumber : String) : Employee
+    + getEmployees() : List<Employee>
+    + addProject(project : Project) : void
+    + findProject(projectName : String) : Project
+    + getProjects() : List<Project>
+    + addCourse(course : Course) : void
+    + findCourse(number : String) : Course
+    + getCourses() : List<Course>
+    + getNumberOfEmployees() : int
+  }
+
+  class Faculty {
+    - name : String
+    - dean : Employee
+    - institutes : List<Institute>
+    + getName() : String
+    + getDean() : Employee
+    + setDean(dean : Employee) : void
+    + addInstitute(instituteName : String, address : String) : Institute
+    + findInstitute(instituteName : String) : Institute
+    + getInstitutes() : List<Institute>
+    + getEmployeeCount() : int
+  }
+
+  class Institute {
+    - name : String
+    - address : String
+    - staff : List<ResearchStaff>
+    + getName() : String
+    + getAddress() : String
+    + getStaff() : List<ResearchStaff>
+    + findStaff(socialSecurityNumber : String) : ResearchStaff
+    ~ addStaff(researchStaff : ResearchStaff) : void
+  }
+
+  class Course {
+    - number : String
+    - name : String
+    - weeklyDuration : int
+    - lecturers : List<Lecturer>
+    + getNumber() : String
+    + getName() : String
+    + getWeeklyDuration() : int
+    + setWeeklyDuration(weeklyDuration : int) : void
+    + getLecturers() : List<Lecturer>
+    ~ addLecturer(lecturer : Lecturer) : void
+  }
+
+  class Project {
+    - name : String
+    - startDate : LocalDate
+    - endDate : LocalDate
+    - status : ProjectStatus
+    - participations : List<ProjectParticipation>
+    + getName() : String
+    + getStartDate() : LocalDate
+    + getEndDate() : LocalDate
+    + getStatus() : ProjectStatus
+    + addParticipant(staff : ResearchStaff, hours : int) : ProjectParticipation
+    + start() : void
+    + suspend() : void
+    + resume() : void
+    + finish() : void
+    + getParticipations() : List<ProjectParticipation>
+    + getParticipants() : List<ResearchStaff>
+    + getTotalHours() : int
+  }
+
+  class ProjectParticipation {
+    - staff : ResearchStaff
+    - project : Project
+    - hours : int
+    ~ ProjectParticipation(staff : ResearchStaff, project : Project, hours : int)
+    + getStaff() : ResearchStaff
+    + getProject() : Project
+    + getHours() : int
+    + setHours(hours : int) : void
+  }
+
+  enum ProjectStatus {
+    CREATED
+    RECRUITING
+    ACTIVE
+    SUSPENDED
+    FINISHED
+    + getCaption() : String
+  }
+}
+
+package "service" as servicePkg {
+  class UniversityService {
+    - university : University
+    + UniversityService(university : University)
+    + getUniversity() : University
+    + getFaculties() : List<Faculty>
+    + getEmployees() : List<Employee>
+    + getProjects() : List<Project>
+    + getCourses() : List<Course>
+    + createFaculty(facultyName : String) : Faculty
+    + createInstitute(facultyName : String, instituteName : String, address : String) : Institute
+    + hireResearchStaff(ssn : String, name : String, email : String, researchArea : String, facultyName : String, instituteName : String) : ResearchStaff
+    + hireLecturer(ssn : String, name : String, email : String, researchArea : String, facultyName : String, instituteName : String) : Lecturer
+    + hireAdministrativeStaff(ssn : String, name : String, email : String, position : String) : AdministrativeStaff
+    + appointDean(ssn : String, facultyName : String) : void
+    + attachStaffToInstitute(ssn : String, facultyName : String, instituteName : String) : void
+    + createProject(name : String, startDate : LocalDate, endDate : LocalDate) : Project
+    + involveInProject(ssn : String, projectName : String, hours : int) : ProjectParticipation
+    + startProject(projectName : String) : void
+    + suspendProject(projectName : String) : void
+    + resumeProject(projectName : String) : void
+    + finishProject(projectName : String) : void
+    + createCourse(number : String, name : String, weeklyDuration : int) : Course
+    + assignLecturerToCourse(ssn : String, courseNumber : String) : void
+    + getLecturerWeeklyLoad(ssn : String) : int
+    + buildInstituteReport(facultyName : String, instituteName : String) : String
+    + buildStaffCard(ssn : String) : String
+    + buildRegistryReport() : String
+    + findFaculty(facultyName : String) : Faculty
+    + findInstitute(facultyName : String, instituteName : String) : Institute
+    + findEmployee(socialSecurityNumber : String) : Employee
+    + findResearchStaff(socialSecurityNumber : String) : ResearchStaff
+    + findProject(projectName : String) : Project
+    + findCourse(number : String) : Course
+  }
+}
+
+' Обобщение
+Employee <|-- AdministrativeStaff
+Employee <|-- ResearchStaff
+ResearchStaff <|-- Lecturer
+
+' Композиция и ассоциации
+University "1" *-- "0..*" Faculty : содержит
+Faculty "1" *-- "0..*" Institute : включает
+University "1" -- "0..*" Employee : трудоустроен
+Faculty "0..1" --> "0..1" Employee : возглавляет
+University "1" o-- "0..*" Project : ведёт реестр
+University "1" o-- "0..*" Course : ведёт реестр
+ResearchStaff "0..*" -- "1..*" Institute : прикреплён
+Lecturer "0..*" -- "0..*" Course : ведёт
+ResearchStaff "0..*" -- "0..*" Project : участвует
+Project "1" --> "1" ProjectStatus : состояние
+(ResearchStaff, Project) . ProjectParticipation
+UniversityService "1" -- "1" University : использует
+
+note bottom of ProjectParticipation
+  Ассоциативный класс:
+  hours — часы участия
+  конкретного сотрудника
+  в конкретном проекте.
+end note
+
+@enduml

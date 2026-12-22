@@ -1,0 +1,63 @@
+@startuml 04-activity-attach
+' Диаграмма активностей для UC6
+' «Прикрепить научного сотрудника к кафедре».
+title UC6 «Прикрепить научного сотрудника к кафедре» — диаграмма активностей
+
+skinparam dpi 160
+skinparam defaultFontName "DejaVu Sans"
+skinparam shadowing false
+skinparam Activity {
+  BackgroundColor #EAF2FB
+  BorderColor #4A6FA5
+  DiamondBackgroundColor #FFF8DC
+  ArrowColor #4A6FA5
+}
+
+|Сотрудник отдела кадров|
+start
+:Ввести социальный код сотрудника,
+факультет и кафедру;
+
+|Система|
+:attachStaffToInstitute(ssn,
+facultyName, instituteName);
+:findResearchStaff(ssn);
+:findEmployee(ssn);
+if (сотрудник найден?) then (нет)
+  :Ошибка «Сотрудник не найден»;
+  stop
+else (да)
+endif
+if (это научный сотрудник?) then (нет)
+  :Ошибка «Сотрудник не является
+научным сотрудником»;
+  stop
+else (да)
+endif
+:findInstitute(facultyName, instituteName);
+:findFaculty(facultyName);
+if (факультет найден?) then (нет)
+  :Ошибка «Факультет не найден»;
+  stop
+else (да)
+endif
+if (кафедра найдена?) then (нет)
+  :Ошибка «Кафедра не найдена»;
+  stop
+else (да)
+endif
+:staff.attachTo(institute);
+:institute.addStaff(staff);
+note right
+  attachTo() и addStaff()
+  идемпотентны и поддерживают
+  двустороннюю ссылку.
+end note
+:Сформировать подтверждение;
+
+|Сотрудник отдела кадров|
+:Получить подтверждение
+о прикреплении;
+stop
+
+@enduml

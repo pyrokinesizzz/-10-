@@ -1,0 +1,87 @@
+@startuml 03-sequence-involve
+' Диаграмма последовательностей для UC8
+' «Вовлечь научного сотрудника в проект».
+' Все объектные линии — объекты классов диаграммы классов.
+' Все сообщения — существующие вызовы методов.
+title UC8 «Вовлечь научного сотрудника в проект» — диаграмма последовательностей
+
+skinparam dpi 160
+skinparam defaultFontName "DejaVu Sans"
+skinparam shadowing false
+skinparam sequenceMessageAlign center
+skinparam responseMessageBelowArrow true
+skinparam ParticipantPadding 12
+skinparam BoxPadding 8
+hide footbox
+autonumber
+
+actor "Сотрудник\nотдела кадров" as HR
+participant ":UniversityService" as Service
+participant ":University" as University
+participant ":ResearchStaff" as Staff
+participant ":Project" as Project
+participant ":ProjectParticipation" as Participation
+
+HR -> Service : involveInProject(ssn, projectName, hours)
+activate Service
+
+Service -> Service : findResearchStaff(ssn)
+activate Service
+Service -> Service : findEmployee(ssn)
+activate Service
+Service -> University : findEmployee(ssn)
+activate University
+University --> Service : employee
+deactivate University
+Service --> Service : employee
+deactivate Service
+Service --> Service : staff
+deactivate Service
+
+Service -> Service : findProject(projectName)
+activate Service
+Service -> University : findProject(projectName)
+activate University
+University --> Service : project
+deactivate University
+Service --> Service : project
+deactivate Service
+
+Service -> Staff : joinProject(project, hours)
+activate Staff
+Staff -> Project : addParticipant(this, hours)
+activate Project
+Project -> Participation : <<create>> ProjectParticipation(staff, this, hours)
+activate Participation
+Participation --> Project : participation
+deactivate Participation
+Project -> Staff : addParticipation(participation)
+activate Staff
+Staff --> Project
+deactivate Staff
+Project --> Staff : participation
+deactivate Project
+Staff --> Service : participation
+deactivate Staff
+
+Service --> HR : participation
+deactivate Service
+
+note over Project
+  Если проект в состоянии CREATED,
+  addParticipant() переводит его
+  в RECRUITING (см. 05-state-project.puml).
+end note
+
+note over Participation
+  Ассоциативный класс:
+  часы относятся к паре
+  «сотрудник — проект».
+end note
+
+note over HR
+  Актор — внешняя роль.
+  Объектные линии — классы модели.
+end note
+
+@enduml

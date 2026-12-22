@@ -1,0 +1,111 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" contentScriptType="application/ecmascript" contentStyleType="text/css" height="2235px" preserveAspectRatio="none" style="width:1221px;height:2235px;" version="1.1" viewBox="0 0 1221 2235" width="1221.6667px" zoomAndPan="magnify"><defs/><g><text fill="#000000" font-family="DejaVu Sans" font-size="30" lengthAdjust="spacingAndGlyphs" textLength="1198.3333" x="3.3333" y="27.8467">Диаграмма прецедентов — «Университетская информационная система»</text><!--MD5=[c34e6b25c60820bfa7dcb8889b272b6a]
+cluster Университетская информационная система--><rect fill="#FFFFFF" height="2143.3333" style="stroke: #000000; stroke-width: 2.5;" width="626.6667" x="529.1667" y="74.9219"/><text fill="#000000" font-family="DejaVu Sans" font-size="23.3333" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="600" x="542.5" y="99.9137">Университетская информационная система</text><ellipse cx="841.4274" cy="438.3158" fill="#EAF2FB" rx="143.0941" ry="34.2273" style="stroke: #4A6FA5; stroke-width: 2.5;"/><text fill="#000000" font-family="DejaVu Sans" font-size="20" lengthAdjust="spacingAndGlyphs" textLength="41.6667" x="820.5941" y="426.871">UC1</text><text fill="#000000" font-family="DejaVu Sans" font-size="20" lengthAdjust="spacingAndGlyphs" textLength="220" x="731.4274" y="450.1522">Создать факультет</text><ellipse cx="841.2846" cy="565.0116" fill="#EAF2FB" rx="129.6179" ry="34.2564" style="stroke: #4A6FA5; stroke-width: 2.5;"/><text fill="#000000" font-family="DejaVu Sans" font-size="20" lengthAdjust="spacingAndGlyphs" textLength="41.6667" x="820.4513" y="553.6149">UC2</text><text fill="#000000" font-family="DejaVu Sans" font-size="20" lengthAdjust="spacingAndGlyphs" textLength="198.3333" x="742.1179" y="576.8961">Открыть кафедру</text><ellipse cx="841.4421" cy="701.3395" fill="#EAF2FB" rx="116.4421" ry="43.9177" style="stroke: #4A6FA5; stroke-width: 2.5;"/><text fill="#000000" font-family="DejaVu Sans" font-size="20" lengthAdjust="spacingAndGlyphs" textLength="41.6667" x="820.6087" y="680.5559">UC3</text><text fill="#000000" font-family="DejaVu Sans" font-size="20" lengthAdjust="spacingAndGlyphs" textLength="200" x="741.4421" y="703.8371">Принять научного</text><text fill="#000000" font-family="DejaVu Sans" font-size="20" lengthAdjust="spacingAndGlyphs" textLength="130" x="776.4421" y="727.1184">сотрудника</text><ellipse cx="841.4561" cy="846.9262" fill="#EAF2FB" rx="178.9561" ry="42.0043" style="stroke: #4A6FA5; stroke-width: 2.5;"/><text fill="#000000" font-family="DejaVu Sans" font-size="20" lengthAdjust="spacingAndGlyphs" textLength="41.6667" x="820.6228" y="828.8543">UC4</text><text fill="#000000" font-family="DejaVu Sans" font-size="20" lengthAdjust="spacingAndGlyphs" textLength="328.3333" x="677.2895" y="852.1356">Принять административного</text><text fill="#000000" font-family="DejaVu Sans" font-size="20" lengthAdjust="spacingAndGlyphs" textLength="130" x="776.4561" y="875.4168">сотрудника</text><ellipse cx="841.2629" cy="981.6683" fill="#EAF2FB" rx="133.7629" ry="34.2465" style="stroke: #4A6FA5; stroke-width: 2.5;"/><text fill="#000000" font-family="DejaVu Sans" font-size="20" lengthAdjust="spacingAndGlyphs" textLength="41.6667" x="820.4296" y="970.2551">UC5</text><text fill="#000000" font-family="DejaVu Sans" font-size="20" lengthAdjust="spacingAndGlyphs" textLength="205" x="738.7629" y="993.5364">Назначить декана</text><ellipse cx="841.3488" cy="1122.883" fill="#EAF2FB" rx="163.8488" ry="48.7945" style="stroke: #4A6FA5; stroke-width: 2.5;"/><text fill="#000000" font-family="DejaVu Sans" font-size="20" lengthAdjust="spacingAndGlyphs" textLength="41.6667" x="820.5155" y="1096.9147">UC6</text><text fill="#000000" font-family="DejaVu Sans" font-size="20" lengthAdjust="spacingAndGlyphs" textLength="240" x="721.3488" y="1120.196">Прикрепить научного</text><text fill="#000000" font-family="DejaVu Sans" font-size="20" lengthAdjust="spacingAndGlyphs" textLength="253.3333" x="714.6821" y="1143.4772">сотрудника к кафедре</text><ellipse cx="841.5608" cy="1265.045" fill="#EAF2FB" rx="118.2275" ry="34.2897" style="stroke: #4A6FA5; stroke-width: 2.5;"/><text fill="#000000" font-family="DejaVu Sans" font-size="20" lengthAdjust="spacingAndGlyphs" textLength="41.6667" x="820.7275" y="1253.7032">UC7</text><text fill="#000000" font-family="DejaVu Sans" font-size="20" lengthAdjust="spacingAndGlyphs" textLength="180" x="751.5608" y="1276.9844">Создать проект</text><ellipse cx="841.5976" cy="1406.2394" fill="#EAF2FB" rx="152.4309" ry="48.8176" style="stroke: #4A6FA5; stroke-width: 2.5;"/><text fill="#000000" font-family="DejaVu Sans" font-size="20" lengthAdjust="spacingAndGlyphs" textLength="41.6667" x="820.7643" y="1380.3095">UC8</text><text fill="#000000" font-family="DejaVu Sans" font-size="20" lengthAdjust="spacingAndGlyphs" textLength="193.3333" x="744.9309" y="1403.5907">Вовлечь научного</text><text fill="#000000" font-family="DejaVu Sans" font-size="20" lengthAdjust="spacingAndGlyphs" textLength="235" x="724.0976" y="1426.872">сотрудника в проект</text><ellipse cx="841.2598" cy="1559.6837" fill="#EAF2FB" rx="145.4265" ry="44.7618" style="stroke: #4A6FA5; stroke-width: 2.5;"/><text fill="#000000" font-family="DejaVu Sans" font-size="20" lengthAdjust="spacingAndGlyphs" textLength="41.6667" x="820.4265" y="1537.8098">UC9</text><text fill="#000000" font-family="DejaVu Sans" font-size="20" lengthAdjust="spacingAndGlyphs" textLength="246.6667" x="717.9265" y="1561.0911">Управлять жизненным</text><text fill="#000000" font-family="DejaVu Sans" font-size="20" lengthAdjust="spacingAndGlyphs" textLength="180" x="751.2598" y="1584.3723">циклом проекта</text><ellipse cx="841.6307" cy="168.0814" fill="#EAF2FB" rx="154.1307" ry="34.8261" style="stroke: #4A6FA5; stroke-width: 2.5;"/><text fill="#000000" font-family="DejaVu Sans" font-size="20" lengthAdjust="spacingAndGlyphs" textLength="55" x="814.1307" y="156.2146">UC10</text><text fill="#000000" font-family="DejaVu Sans" font-size="20" lengthAdjust="spacingAndGlyphs" textLength="243.3333" x="719.9641" y="179.4959">Создать учебный курс</text><ellipse cx="841.3571" cy="303.3994" fill="#EAF2FB" rx="161.3571" ry="41.8109" style="stroke: #4A6FA5; stroke-width: 2.5;"/><text fill="#000000" font-family="DejaVu Sans" font-size="20" lengthAdjust="spacingAndGlyphs" textLength="55" x="813.8571" y="285.9255">UC11</text><text fill="#000000" font-family="DejaVu Sans" font-size="20" lengthAdjust="spacingAndGlyphs" textLength="296.6667" x="693.0237" y="309.2067">Назначить преподавателя</text><text fill="#000000" font-family="DejaVu Sans" font-size="20" lengthAdjust="spacingAndGlyphs" textLength="80" x="801.3571" y="332.488">на курс</text><ellipse cx="841.3744" cy="2150.2318" fill="#EAF2FB" rx="134.7077" ry="41.9766" style="stroke: #4A6FA5; stroke-width: 2.5;"/><text fill="#000000" font-family="DejaVu Sans" font-size="20" lengthAdjust="spacingAndGlyphs" textLength="55" x="813.8744" y="2132.244">UC12</text><text fill="#000000" font-family="DejaVu Sans" font-size="20" lengthAdjust="spacingAndGlyphs" textLength="245" x="718.8744" y="2155.5252">Просмотреть учебную</text><text fill="#000000" font-family="DejaVu Sans" font-size="20" lengthAdjust="spacingAndGlyphs" textLength="95" x="793.8744" y="2178.8065">нагрузку</text><ellipse cx="842.0534" cy="1706.1998" fill="#EAF2FB" rx="135.3867" ry="42.9446" style="stroke: #4A6FA5; stroke-width: 2.5;"/><text fill="#000000" font-family="DejaVu Sans" font-size="20" lengthAdjust="spacingAndGlyphs" textLength="55" x="814.5534" y="1686.5567">UC13</text><text fill="#000000" font-family="DejaVu Sans" font-size="20" lengthAdjust="spacingAndGlyphs" textLength="240" x="722.0534" y="1709.8379">Сформировать отчёт</text><text fill="#000000" font-family="DejaVu Sans" font-size="20" lengthAdjust="spacingAndGlyphs" textLength="131.6667" x="776.2201" y="1733.1192">по кафедре</text><ellipse cx="841.3472" cy="1853.0212" fill="#EAF2FB" rx="125.5139" ry="44.766" style="stroke: #4A6FA5; stroke-width: 2.5;"/><text fill="#000000" font-family="DejaVu Sans" font-size="20" lengthAdjust="spacingAndGlyphs" textLength="55" x="813.8472" y="1831.7523">UC14</text><text fill="#000000" font-family="DejaVu Sans" font-size="20" lengthAdjust="spacingAndGlyphs" textLength="211.6667" x="735.5139" y="1855.0335">Получить сведения</text><text fill="#000000" font-family="DejaVu Sans" font-size="20" lengthAdjust="spacingAndGlyphs" textLength="150" x="766.3472" y="1878.3148">о сотруднике</text><ellipse cx="841.6199" cy="2003.3438" fill="#EAF2FB" rx="152.4532" ry="45.9219" style="stroke: #4A6FA5; stroke-width: 2.5;"/><text fill="#000000" font-family="DejaVu Sans" font-size="20" lengthAdjust="spacingAndGlyphs" textLength="55" x="814.1199" y="1980.5878">UC15</text><text fill="#000000" font-family="DejaVu Sans" font-size="20" lengthAdjust="spacingAndGlyphs" textLength="251.6667" x="715.7866" y="2003.869">Просмотреть реестры</text><text fill="#000000" font-family="DejaVu Sans" font-size="20" lengthAdjust="spacingAndGlyphs" textLength="203.3333" x="739.9532" y="2027.1503">проектов и курсов</text><!--MD5=[f1cf4895171720f7d7dbebb70272d69c]
+entity HR--><ellipse cx="372.5" cy="994.0885" fill="#FDF2E3" rx="13.3333" ry="13.3333" style="stroke: #B07D3C; stroke-width: 2.5;"/><path d="M372.5,1007.4219 L372.5,1052.4219 M350.8333,1020.7552 L394.1667,1020.7552 M372.5,1052.4219 L350.8333,1077.4219 M372.5,1052.4219 L394.1667,1077.4219 " fill="none" style="stroke: #B07D3C; stroke-width: 2.5;"/><text fill="#000000" font-family="DejaVu Sans" font-size="20" lengthAdjust="spacingAndGlyphs" textLength="118.3333" x="289.1667" y="1100.153">Сотрудник</text><text fill="#000000" font-family="DejaVu Sans" font-size="20" lengthAdjust="spacingAndGlyphs" textLength="166.6667" x="289.1667" y="1123.4342">отдела кадров</text><!--MD5=[167f7dcdfce200dd4b352d330ea7eb64]
+entity Researcher--><ellipse cx="372.5" cy="1810.7552" fill="#FDF2E3" rx="13.3333" ry="13.3333" style="stroke: #B07D3C; stroke-width: 2.5;"/><path d="M372.5,1824.0885 L372.5,1869.0885 M350.8333,1837.4219 L394.1667,1837.4219 M372.5,1869.0885 L350.8333,1894.0885 M372.5,1869.0885 L394.1667,1894.0885 " fill="none" style="stroke: #B07D3C; stroke-width: 2.5;"/><text fill="#000000" font-family="DejaVu Sans" font-size="20" lengthAdjust="spacingAndGlyphs" textLength="91.6667" x="314.1667" y="1916.8197">Научный</text><text fill="#000000" font-family="DejaVu Sans" font-size="20" lengthAdjust="spacingAndGlyphs" textLength="116.6667" x="314.1667" y="1940.1009">сотрудник</text><!--MD5=[972c20750fecd577158d392eb01578d9]
+entity Dean--><ellipse cx="102.5" cy="1822.4219" fill="#FDF2E3" rx="13.3333" ry="13.3333" style="stroke: #B07D3C; stroke-width: 2.5;"/><path d="M102.5,1835.7552 L102.5,1880.7552 M80.8333,1849.0885 L124.1667,1849.0885 M102.5,1880.7552 L80.8333,1905.7552 M102.5,1880.7552 L124.1667,1905.7552 " fill="none" style="stroke: #B07D3C; stroke-width: 2.5;"/><text fill="#000000" font-family="DejaVu Sans" font-size="20" lengthAdjust="spacingAndGlyphs" textLength="68.3333" x="68.3333" y="1928.4863">Декан</text><!--MD5=[9642be9e27d3356614e146876c7fe741]
+entity Lecturer--><ellipse cx="102.5" cy="2055.7552" fill="#FDF2E3" rx="13.3333" ry="13.3333" style="stroke: #B07D3C; stroke-width: 2.5;"/><path d="M102.5,2069.0885 L102.5,2114.0885 M80.8333,2082.4219 L124.1667,2082.4219 M102.5,2114.0885 L80.8333,2139.0885 M102.5,2114.0885 L124.1667,2139.0885 " fill="none" style="stroke: #B07D3C; stroke-width: 2.5;"/><text fill="#000000" font-family="DejaVu Sans" font-size="20" lengthAdjust="spacingAndGlyphs" textLength="173.3333" x="15.8333" y="2161.8197">Преподаватель</text><!--MD5=[b0e8f89d86a557b44037ac51c5b1f3d4]
+link Dean to Researcher--><path d="M136.8667,1869.9219 C172.35,1869.9219 230.55,1869.9219 280.0167,1869.9219 " fill="none" id="Dean-&gt;Researcher" style="stroke: #4A6FA5; stroke-width: 1.6666666666666667;"/><polygon fill="none" points="280.7167,1858.2552,314.05,1869.9219,280.7167,1881.5885,280.7167,1858.2552" style="stroke: #4A6FA5; stroke-width: 1.6666666666666667;"/><!--MD5=[5fd3a57a7804e033d7b5e6e43d66a99c]
+link Lecturer to Researcher--><path d="M177.0333,2039.4885 C211.6167,2009.2385 253.0667,1972.9719 288.75,1941.7385 " fill="none" id="Lecturer-&gt;Researcher" style="stroke: #4A6FA5; stroke-width: 1.6666666666666667;"/><polygon fill="none" points="281.35,1932.7219,314.1167,1919.5552,296.7167,1950.2719,281.35,1932.7219" style="stroke: #4A6FA5; stroke-width: 1.6666666666666667;"/><!--MD5=[54fff593df5f84862c144456372944d6]
+link HR to UC1--><path d="M383.5,978.2219 C401.85,843.0219 446.95,566.5552 515.8333,501.5885 C564.4333,455.7552 635.9333,438.5219 699.4167,433.3385 " fill="none" id="HR-UC1" style="stroke: #4A6FA5; stroke-width: 1.6666666666666667;"/><!--MD5=[fc0cfbcad56f2547356e14c6953398ec]
+link HR to UC2--><path d="M377.1667,977.8719 C385.2667,881.8219 414.1833,717.5885 515.8333,628.2552 C569.0333,581.5052 646.35,565.1219 712.1167,560.6885 " fill="none" id="HR-UC2" style="stroke: #4A6FA5; stroke-width: 1.6666666666666667;"/><!--MD5=[7feffc1517a96b780841e8d1a0d333cb]
+link HR to UC3--><path d="M393.1,977.8219 C413.0333,914.1719 450.7833,825.5385 515.8333,774.9219 C575.0333,728.8552 657.7,710.6719 724.7333,703.9219 " fill="none" id="HR-UC3" style="stroke: #4A6FA5; stroke-width: 1.6666666666666667;"/><!--MD5=[10e7a1298834b02861f7f9e8582a7c08]
+link HR to UC4--><path d="M437.9833,978.2385 C460.5,955.9385 487.35,933.4219 515.8333,918.2552 C565.6833,891.7052 624.8833,874.9719 678.95,864.4385 " fill="none" id="HR-UC4" style="stroke: #4A6FA5; stroke-width: 1.6666666666666667;"/><!--MD5=[0e7ce955b189992966627ebbd693584f]
+link HR to UC5--><path d="M455.85,1040.6885 C530.7333,1029.1719 642.3667,1011.9885 726.0333,999.1219 " fill="none" id="HR-UC5" style="stroke: #4A6FA5; stroke-width: 1.6666666666666667;"/><!--MD5=[5a02a77d9f5726fe4b2dd7a7307d6c92]
+link HR to UC6--><path d="M455.85,1065.5219 C521.6,1075.4052 615.6833,1089.5552 694.2833,1101.3552 " fill="none" id="HR-UC6" style="stroke: #4A6FA5; stroke-width: 1.6666666666666667;"/><!--MD5=[360d054cda09cc5f42780517a2ff9e90]
+link HR to UC7--><path d="M429.65,1128.4719 C453.3,1155.4552 483.0333,1183.6385 515.8333,1201.5885 C579.7167,1236.5385 660,1252.4052 724.6833,1259.5052 " fill="none" id="HR-UC7" style="stroke: #4A6FA5; stroke-width: 1.6666666666666667;"/><!--MD5=[02274c812dc303ab829627c25e421bf8]
+link HR to UC8--><path d="M393.9333,1128.8052 C414.25,1191.4719 452.0667,1278.1385 515.8333,1328.2552 C565.45,1367.2552 631.5833,1387.2385 691.1833,1397.3385 " fill="none" id="HR-UC8" style="stroke: #4A6FA5; stroke-width: 1.6666666666666667;"/><!--MD5=[8292b61c2d107f69e327254c81f5b68e]
+link HR to UC9--><path d="M377.2167,1128.4219 C385.3167,1225.2219 414.25,1392.0552 515.8333,1484.9219 C564.2333,1529.1552 633.4333,1548.9052 695.4833,1557.1885 " fill="none" id="HR-UC9" style="stroke: #4A6FA5; stroke-width: 1.6666666666666667;"/><!--MD5=[9d83904a6f7f6ca78f7a4aad93da62de]
+link HR to UC10--><path d="M376.5833,977.7219 C384,795.1052 412.7167,337.0219 515.8333,231.5885 C560.5333,185.8719 627.8,167.9719 689.4833,162.3219 " fill="none" id="HR-UC10" style="stroke: #4A6FA5; stroke-width: 1.6666666666666667;"/><!--MD5=[2d7142bd2cba6d2df9a3322745f309d9]
+link HR to UC11--><path d="M379.75,978.2219 C393.05,820.0052 432,459.7385 515.8333,374.9219 C558.5833,331.6719 621.15,311.9052 679.9333,303.6052 " fill="none" id="HR-UC11" style="stroke: #4A6FA5; stroke-width: 1.6666666666666667;"/><!--MD5=[86422cc66df73ff9e1a3634f4e244d11]
+link HR to UC13--><path d="M382.7167,1128.6052 C400.2,1269.0885 444.5,1563.1385 515.8333,1633.2552 C565.6167,1682.2052 640.7667,1701.2552 706.1667,1707.7552 " fill="none" id="HR-UC13" style="stroke: #4A6FA5; stroke-width: 1.6666666666666667;"/><!--MD5=[6088eef4a1dd40b0e0fe9d16aa365790]
+link HR to UC14--><path d="M378.7,1128.2885 C390.2833,1294.4219 426.6167,1685.9052 515.8333,1778.2552 C567.0167,1831.2219 647.6167,1850.0385 715.65,1855.5719 " fill="none" id="HR-UC14" style="stroke: #4A6FA5; stroke-width: 1.6666666666666667;"/><!--MD5=[c9aa2673335a1302b9e7ad275eab0bda]
+link HR to UC15--><path d="M381.5667,1128.4052 C402.05,1329.4219 461.4667,1868.2052 515.8333,1926.5885 C559.7667,1973.7885 626.9333,1994.4052 688.75,2002.6552 " fill="none" id="HR-UC15" style="stroke: #4A6FA5; stroke-width: 1.6666666666666667;"/><!--MD5=[7d6a4630546b825fb46343e4ec24f3bf]
+link Researcher to UC14--><path d="M431.2833,1867.8719 C501.8667,1865.3552 623.9333,1860.9885 716.3333,1857.6719 " fill="none" id="Researcher-UC14" style="stroke: #4A6FA5; stroke-width: 1.6666666666666667;"/><!--MD5=[66dc1a1d3e4448cc11f022dc463f0b54]
+link Researcher to UC15--><path d="M431.3667,1895.0385 C456.9,1905.6719 487.55,1917.6385 515.8333,1926.5885 C580.35,1946.9885 653.6,1964.7552 714.1333,1978.0385 " fill="none" id="Researcher-UC15" style="stroke: #4A6FA5; stroke-width: 1.6666666666666667;"/><!--MD5=[521d2416e8aa75840d7542dfedc05433]
+link Lecturer to UC12--><path d="M189.3,2108.6552 C316.9667,2116.7552 559.0667,2132.1052 709.2667,2141.6385 " fill="none" id="Lecturer-UC12" style="stroke: #4A6FA5; stroke-width: 1.6666666666666667;"/><!--MD5=[b491f364d12049bcfef09fb0df25eed0]
+link Dean to UC12--><path d="M137.1833,1889.3552 C173.8667,1910.7219 235.0833,1945.6719 289.1667,1973.2552 C388.0667,2023.6885 410.65,2042.7385 515.8333,2078.2552 C582.7333,2100.8385 659.8333,2118.2219 722.05,2130.2052 " fill="none" id="Dean-UC12" style="stroke: #4A6FA5; stroke-width: 1.6666666666666667;"/><!--MD5=[afa0f11cdfa0de5ae1a6faeb606d5d67]
+link Dean to UC13--><path d="M136.9833,1845.7052 C172.5333,1820.8719 231.85,1783.3385 289.1667,1764.9219 C426.9667,1720.6552 593.1167,1708.2719 706.6667,1705.5885 " fill="none" id="Dean-UC13" style="stroke: #4A6FA5; stroke-width: 1.6666666666666667;"/><!--MD5=[f7b1846174ebb8257c8c1742416375a9]
+@startuml 01-use-case
+title Диаграмма прецедентов — «Университетская информационная система»
+
+skinparam dpi 160
+skinparam defaultFontName "DejaVu Sans"
+skinparam shadowing false
+skinparam packageStyle rectangle
+skinparam usecase {
+  BackgroundColor #EAF2FB
+  BorderColor #4A6FA5
+  ArrowColor #4A6FA5
+  FontSize 12
+}
+skinparam actor {
+  BackgroundColor #FDF2E3
+  BorderColor #B07D3C
+  FontSize 12
+}
+skinparam note {
+  BackgroundColor #FFF8DC
+  BorderColor #C9B458
+  FontSize 10
+}
+left to right direction
+
+actor "Сотрудник\nотдела кадров" as HR
+actor "Научный\nсотрудник" as Researcher
+actor "Декан" as Dean
+actor "Преподаватель" as Lecturer
+
+Dean - -|> Researcher
+Lecturer - -|> Researcher
+
+rectangle "Университетская информационная система" {
+  usecase "UC1\nСоздать факультет" as UC1
+  usecase "UC2\nОткрыть кафедру" as UC2
+  usecase "UC3\nПринять научного\nсотрудника" as UC3
+  usecase "UC4\nПринять административного\nсотрудника" as UC4
+  usecase "UC5\nНазначить декана" as UC5
+  usecase "UC6\nПрикрепить научного\nсотрудника к кафедре" as UC6
+  usecase "UC7\nСоздать проект" as UC7
+  usecase "UC8\nВовлечь научного\nсотрудника в проект" as UC8
+  usecase "UC9\nУправлять жизненным\nциклом проекта" as UC9
+  usecase "UC10\nСоздать учебный курс" as UC10
+  usecase "UC11\nНазначить преподавателя\nна курс" as UC11
+  usecase "UC12\nПросмотреть учебную\nнагрузку" as UC12
+  usecase "UC13\nСформировать отчёт\nпо кафедре" as UC13
+  usecase "UC14\nПолучить сведения\nо сотруднике" as UC14
+  usecase "UC15\nПросмотреть реестры\nпроектов и курсов" as UC15
+}
+
+HR - - UC1
+HR - - UC2
+HR - - UC3
+HR - - UC4
+HR - - UC5
+HR - - UC6
+HR - - UC7
+HR - - UC8
+HR - - UC9
+HR - - UC10
+HR - - UC11
+HR - - UC13
+HR - - UC14
+HR - - UC15
+
+Researcher - - UC14
+Researcher - - UC15
+Lecturer - - UC12
+Dean - - UC12
+Dean - - UC13
+
+@enduml
+
+PlantUML version 1.2020.02(Sun Mar 01 13:22:07 MSK 2020)
+(GPL source distribution)
+Java Runtime: OpenJDK Runtime Environment
+JVM: OpenJDK 64-Bit Server VM
+Java Version: 17.0.21.1+2-1-24.04.1-Ubuntu
+Operating System: Linux
+Default Encoding: UTF-8
+Language: en
+Country: US
+--></g></svg>

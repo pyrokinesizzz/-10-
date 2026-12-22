@@ -1,0 +1,75 @@
+@startuml 01-use-case
+' Диаграмма прецедентов единственной системы
+' «Университетская информационная система».
+title Диаграмма прецедентов — «Университетская информационная система»
+
+skinparam dpi 160
+skinparam defaultFontName "DejaVu Sans"
+skinparam shadowing false
+skinparam packageStyle rectangle
+skinparam usecase {
+  BackgroundColor #EAF2FB
+  BorderColor #4A6FA5
+  ArrowColor #4A6FA5
+  FontSize 12
+}
+skinparam actor {
+  BackgroundColor #FDF2E3
+  BorderColor #B07D3C
+  FontSize 12
+}
+skinparam note {
+  BackgroundColor #FFF8DC
+  BorderColor #C9B458
+  FontSize 10
+}
+left to right direction
+
+actor "Сотрудник\nотдела кадров" as HR
+actor "Научный\nсотрудник" as Researcher
+actor "Декан" as Dean
+actor "Преподаватель" as Lecturer
+
+Dean --|> Researcher
+Lecturer --|> Researcher
+
+rectangle "Университетская информационная система" {
+  usecase "UC1\nСоздать факультет" as UC1
+  usecase "UC2\nОткрыть кафедру" as UC2
+  usecase "UC3\nПринять научного\nсотрудника" as UC3
+  usecase "UC4\nПринять административного\nсотрудника" as UC4
+  usecase "UC5\nНазначить декана" as UC5
+  usecase "UC6\nПрикрепить научного\nсотрудника к кафедре" as UC6
+  usecase "UC7\nСоздать проект" as UC7
+  usecase "UC8\nВовлечь научного\nсотрудника в проект" as UC8
+  usecase "UC9\nУправлять жизненным\nциклом проекта" as UC9
+  usecase "UC10\nСоздать учебный курс" as UC10
+  usecase "UC11\nНазначить преподавателя\nна курс" as UC11
+  usecase "UC12\nПросмотреть учебную\nнагрузку" as UC12
+  usecase "UC13\nСформировать отчёт\nпо кафедре" as UC13
+  usecase "UC14\nПолучить сведения\nо сотруднике" as UC14
+  usecase "UC15\nПросмотреть реестры\nпроектов и курсов" as UC15
+}
+
+HR -- UC1
+HR -- UC2
+HR -- UC3
+HR -- UC4
+HR -- UC5
+HR -- UC6
+HR -- UC7
+HR -- UC8
+HR -- UC9
+HR -- UC10
+HR -- UC11
+HR -- UC13
+HR -- UC14
+HR -- UC15
+
+Researcher -- UC14
+Researcher -- UC15
+Lecturer -- UC12
+Dean -- UC12
+Dean -- UC13
+
+@enduml

@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" contentScriptType="application/ecmascript" contentStyleType="text/css" height="1360px" preserveAspectRatio="none" style="width:1181px;height:1360px;" version="1.1" viewBox="0 0 1181 1360" width="1181.6667px" zoomAndPan="magnify"><defs/><g><text fill="#000000" font-family="DejaVu Sans" font-size="30" lengthAdjust="spacingAndGlyphs" textLength="1158.3333" x="3.3333" y="27.8467">UC9 «Управлять жизненным циклом проекта» — диаграмма состояний</text><ellipse cx="589.1667" cy="64.9219" fill="#000000" rx="16.6667" ry="16.6667" style="stroke: none; stroke-width: 1.6666666666666667;"/><rect fill="#EAF2FB" height="107.0573" rx="20.8333" ry="20.8333" style="stroke: #4A6FA5; stroke-width: 2.5;" width="206.6667" x="485.8333" y="209.9219"/><line style="stroke: #4A6FA5; stroke-width: 2.5;" x1="485.8333" x2="692.5" y1="253.75" y2="253.75"/><text fill="#000000" font-family="DejaVu Sans" font-size="23.3333" lengthAdjust="spacingAndGlyphs" textLength="111.6667" x="533.3333" y="239.9137">CREATED</text><text fill="#000000" font-family="DejaVu Sans" font-size="20" lengthAdjust="spacingAndGlyphs" textLength="166.6667" x="494.1667" y="280.6478">Проект создан</text><text fill="#000000" font-family="DejaVu Sans" font-size="20" lengthAdjust="spacingAndGlyphs" textLength="173.3333" x="494.1667" y="303.929">участников нет</text><rect fill="#EAF2FB" height="83.776" rx="20.8333" ry="20.8333" style="stroke: #4A6FA5; stroke-width: 2.5;" width="296.6667" x="440.8333" y="449.0885"/><line style="stroke: #4A6FA5; stroke-width: 2.5;" x1="440.8333" x2="737.5" y1="492.9167" y2="492.9167"/><text fill="#000000" font-family="DejaVu Sans" font-size="23.3333" lengthAdjust="spacingAndGlyphs" textLength="141.6667" x="518.3333" y="479.0804">RECRUITING</text><text fill="#000000" font-family="DejaVu Sans" font-size="20" lengthAdjust="spacingAndGlyphs" textLength="263.3333" x="449.1667" y="519.8145">Идёт набор участников</text><rect fill="#EAF2FB" height="83.776" rx="20.8333" ry="20.8333" style="stroke: #4A6FA5; stroke-width: 2.5;" width="263.3333" x="457.5" y="664.9219"/><line style="stroke: #4A6FA5; stroke-width: 2.5;" x1="457.5" x2="720.8333" y1="708.75" y2="708.75"/><text fill="#000000" font-family="DejaVu Sans" font-size="23.3333" lengthAdjust="spacingAndGlyphs" textLength="81.6667" x="548.3333" y="694.9137">ACTIVE</text><text fill="#000000" font-family="DejaVu Sans" font-size="20" lengthAdjust="spacingAndGlyphs" textLength="230" x="465.8333" y="735.6478">Проект выполняется</text><rect fill="#EAF2FB" height="83.776" rx="20.8333" ry="20.8333" style="stroke: #4A6FA5; stroke-width: 2.5;" width="291.6667" x="320" y="876.5885"/><line style="stroke: #4A6FA5; stroke-width: 2.5;" x1="320" x2="611.6667" y1="920.4167" y2="920.4167"/><text fill="#000000" font-family="DejaVu Sans" font-size="23.3333" lengthAdjust="spacingAndGlyphs" textLength="145" x="393.3333" y="906.5804">SUSPENDED</text><text fill="#000000" font-family="DejaVu Sans" font-size="20" lengthAdjust="spacingAndGlyphs" textLength="258.3333" x="328.3333" y="947.3145">Проект приостановлен</text><rect fill="#EAF2FB" height="83.776" rx="20.8333" ry="20.8333" style="stroke: #4A6FA5; stroke-width: 2.5;" width="230" x="482.5" y="1088.2552"/><line style="stroke: #4A6FA5; stroke-width: 2.5;" x1="482.5" x2="712.5" y1="1132.0833" y2="1132.0833"/><text fill="#000000" font-family="DejaVu Sans" font-size="23.3333" lengthAdjust="spacingAndGlyphs" textLength="105" x="545" y="1118.2471">FINISHED</text><text fill="#000000" font-family="DejaVu Sans" font-size="20" lengthAdjust="spacingAndGlyphs" textLength="196.6667" x="490.8333" y="1158.9811">Проект завершён</text><ellipse cx="447.5" cy="1306.5885" fill="none" rx="16.6667" ry="16.6667" style="stroke: #000000; stroke-width: 1.6666666666666667;"/><ellipse cx="448.3333" cy="1307.4219" fill="#000000" rx="10" ry="10" style="stroke: none; stroke-width: 1.6666666666666667;"/><path d="M39.1667,444.9219 L39.1667,537.2526 A0,0 0 0 0 39.1667,537.2526 L382.5,537.2526 A0,0 0 0 0 382.5,537.2526 L382.5,497.4219 L440.1833,490.7552 L382.5,484.0885 L382.5,461.5885 L365.8333,444.9219 L39.1667,444.9219 A0,0 0 0 0 39.1667,444.9219 " fill="#FBFB77" style="stroke: #A80036; stroke-width: 1.6666666666666667;"/><path d="M365.8333,444.9219 L365.8333,461.5885 L382.5,461.5885 L365.8333,444.9219 " fill="#FBFB77" style="stroke: #A80036; stroke-width: 1.6666666666666667;"/><text fill="#000000" font-family="DejaVu Sans" font-size="21.6667" lengthAdjust="spacingAndGlyphs" textLength="250" x="49.1667" y="473.3667">start() запрещён, если</text><text fill="#000000" font-family="DejaVu Sans" font-size="21.6667" lengthAdjust="spacingAndGlyphs" textLength="308.3333" x="49.1667" y="498.5881">в проекте нет участников:</text><text fill="#000000" font-family="DejaVu Sans" font-size="21.6667" lengthAdjust="spacingAndGlyphs" textLength="228.3333" x="49.1667" y="523.8094">IllegalStateException.</text><path d="M522.5,1273.2552 L522.5,1340.3646 A0,0 0 0 0 522.5,1340.3646 L972.5,1340.3646 A0,0 0 0 0 972.5,1340.3646 L972.5,1289.9219 L955.8333,1273.2552 L726.5667,1273.2552 L632.2833,1171.7885 L713.2333,1273.2552 L522.5,1273.2552 A0,0 0 0 0 522.5,1273.2552 " fill="#FBFB77" style="stroke: #A80036; stroke-width: 1.6666666666666667;"/><path d="M955.8333,1273.2552 L955.8333,1289.9219 L972.5,1289.9219 L955.8333,1273.2552 " fill="#FBFB77" style="stroke: #A80036; stroke-width: 1.6666666666666667;"/><text fill="#000000" font-family="DejaVu Sans" font-size="21.6667" lengthAdjust="spacingAndGlyphs" textLength="375" x="532.5" y="1301.7">addParticipant() разрешён только</text><text fill="#000000" font-family="DejaVu Sans" font-size="21.6667" lengthAdjust="spacingAndGlyphs" textLength="415" x="532.5" y="1326.9214">в состояниях CREATED и RECRUITING.</text><!--MD5=[92e73ed3c233abf4de5b14700e30a712]
+link *start to CREATED--><path d="M589.1667,81.8885 C589.1667,107.2885 589.1667,159.4719 589.1667,201.0885 " fill="none" id="*start-&gt;CREATED" style="stroke: #4A6FA5; stroke-width: 1.6666666666666667;"/><polygon fill="#4A6FA5" points="589.1667,209.8052,595.8333,194.8052,589.1667,201.4719,582.5,194.8052,589.1667,209.8052" style="stroke: #4A6FA5; stroke-width: 1.6666666666666667;"/><text fill="#000000" font-family="DejaVu Sans" font-size="21.6667" lengthAdjust="spacingAndGlyphs" textLength="440" x="590.8333" y="153.3667">createProject(name, startDate, endDate)</text><!--MD5=[47525f75938d4dcbd2d096ca38887240]
+link CREATED to RECRUITING--><path d="M589.1667,316.9219 C589.1667,354.0385 589.1667,403.6385 589.1667,440.0719 " fill="none" id="CREATED-&gt;RECRUITING" style="stroke: #4A6FA5; stroke-width: 1.6666666666666667;"/><polygon fill="#4A6FA5" points="589.1667,448.5552,595.8333,433.5552,589.1667,440.2219,582.5,433.5552,589.1667,448.5552" style="stroke: #4A6FA5; stroke-width: 1.6666666666666667;"/><text fill="#000000" font-family="DejaVu Sans" font-size="21.6667" lengthAdjust="spacingAndGlyphs" textLength="290" x="590.8333" y="388.3667">addParticipant(staff, hours)</text><!--MD5=[d96a07556555ea18673c307f2c4d2137]
+link RECRUITING to RECRUITING--><path d="M737.7833,470.6385 C771.3167,472.4385 795.8333,479.1552 795.8333,490.7552 C795.8333,501.3552 775.35,507.8719 746.2167,510.3052 " fill="none" id="RECRUITING-&gt;RECRUITING" style="stroke: #4A6FA5; stroke-width: 1.6666666666666667;"/><polygon fill="#4A6FA5" points="737.7833,510.8719,753.2054,516.4937,746.097,510.3002,752.2906,503.1918,737.7833,510.8719" style="stroke: #4A6FA5; stroke-width: 1.6666666666666667;"/><text fill="#000000" font-family="DejaVu Sans" font-size="21.6667" lengthAdjust="spacingAndGlyphs" textLength="290" x="805.8333" y="498.3667">addParticipant(staff, hours)</text><!--MD5=[bf45a84d60da4b21779a208b12a9b665]
+link RECRUITING to ACTIVE--><path d="M589.1667,532.8885 C589.1667,567.9052 589.1667,618.6052 589.1667,655.9052 " fill="none" id="RECRUITING-&gt;ACTIVE" style="stroke: #4A6FA5; stroke-width: 1.6666666666666667;"/><polygon fill="#4A6FA5" points="589.1667,664.6052,595.8333,649.6052,589.1667,656.2719,582.5,649.6052,589.1667,664.6052" style="stroke: #4A6FA5; stroke-width: 1.6666666666666667;"/><text fill="#000000" font-family="DejaVu Sans" font-size="21.6667" lengthAdjust="spacingAndGlyphs" textLength="260" x="590.8333" y="608.3667">start() [participants &gt; 0]</text><!--MD5=[8dcf534493161da58ec58857ca8ed31b]
+link ACTIVE to SUSPENDED--><path d="M461.85,748.3219 C440.2333,760.8719 420.5833,777.1719 407.5,798.2552 C393.4833,820.8385 404.15,847.2385 420,869.3885 " fill="none" id="ACTIVE-&gt;SUSPENDED" style="stroke: #4A6FA5; stroke-width: 1.6666666666666667;"/><polygon fill="#4A6FA5" points="425.0667,876.1052,421.336,860.12,420.04,869.4586,410.7014,868.1626,425.0667,876.1052" style="stroke: #4A6FA5; stroke-width: 1.6666666666666667;"/><text fill="#000000" font-family="DejaVu Sans" font-size="21.6667" lengthAdjust="spacingAndGlyphs" textLength="106.6667" x="409.1667" y="820.0334">suspend()</text><!--MD5=[4d5b3acd51b36475bb96252b46e13b17]
+link SUSPENDED to ACTIVE--><path d="M492.9,876.2052 C502.9667,860.8385 514.3333,843.0552 524.1667,826.5885 C537.7667,803.8385 552.0333,778.0885 563.7333,756.4219 " fill="none" id="SUSPENDED-&gt;ACTIVE" style="stroke: #4A6FA5; stroke-width: 1.6666666666666667;"/><polygon fill="#4A6FA5" points="567.9167,748.6552,554.9315,758.6966,563.963,755.9909,566.6686,765.0225,567.9167,748.6552" style="stroke: #4A6FA5; stroke-width: 1.6666666666666667;"/><text fill="#000000" font-family="DejaVu Sans" font-size="21.6667" lengthAdjust="spacingAndGlyphs" textLength="98.3333" x="540.8333" y="820.0334">resume()</text><!--MD5=[057b1d25726e72db7abe3ed3c32cf7e3]
+link ACTIVE to FINISHED--><path d="M626.5833,748.6885 C637.6833,763.2385 648.4167,780.4719 654.1667,798.2552 C685.6167,895.5219 647.1167,1014.8719 619.9333,1080.0719 " fill="none" id="ACTIVE-&gt;FINISHED" style="stroke: #4A6FA5; stroke-width: 1.6666666666666667;"/><polygon fill="#4A6FA5" points="616.6833,1087.7552,628.6904,1076.5626,619.9459,1080.0871,616.4214,1071.3425,616.6833,1087.7552" style="stroke: #4A6FA5; stroke-width: 1.6666666666666667;"/><text fill="#000000" font-family="DejaVu Sans" font-size="21.6667" lengthAdjust="spacingAndGlyphs" textLength="71.6667" x="667.5" y="925.8667">finish()</text><!--MD5=[9d1b05866a3a5378663969aa17c63103]
+link SUSPENDED to FINISHED--><path d="M491.2167,960.0885 C513.0833,994.6719 544.65,1044.6219 567.7,1081.1052 " fill="none" id="SUSPENDED-&gt;FINISHED" style="stroke: #4A6FA5; stroke-width: 1.6666666666666667;"/><polygon fill="#4A6FA5" points="572.1833,1088.2052,569.808,1071.9632,567.7325,1081.16,558.5357,1079.0846,572.1833,1088.2052" style="stroke: #4A6FA5; stroke-width: 1.6666666666666667;"/><text fill="#000000" font-family="DejaVu Sans" font-size="21.6667" lengthAdjust="spacingAndGlyphs" textLength="71.6667" x="542.5" y="1031.7">finish()</text><!--MD5=[0040efb3a4d1323800975c509c520919]
+link FINISHED to *end--><path d="M562.7167,1171.7885 C531.4333,1207.9385 486.9167,1259.3719 463.4333,1286.5219 " fill="none" id="FINISHED-&gt;*end" style="stroke: #4A6FA5; stroke-width: 1.6666666666666667;"/><polygon fill="#4A6FA5" points="457.9333,1292.8719,472.7982,1285.9092,463.3938,1286.5768,462.7262,1277.1724,457.9333,1292.8719" style="stroke: #4A6FA5; stroke-width: 1.6666666666666667;"/><!--MD5=[f8ce053fc21b3caf6c1b6cc04cfea91e]
+@startuml 05-state-project
+title UC9 «Управлять жизненным циклом проекта» — диаграмма состояний
+
+skinparam dpi 160
+skinparam defaultFontName "DejaVu Sans"
+skinparam shadowing false
+skinparam state {
+  BackgroundColor #EAF2FB
+  BorderColor #4A6FA5
+  ArrowColor #4A6FA5
+}
+
+[*] - -> CREATED : createProject(name, startDate, endDate)
+
+CREATED : Проект создан
+CREATED : участников нет
+
+RECRUITING : Идёт набор участников
+ACTIVE : Проект выполняется
+SUSPENDED : Проект приостановлен
+FINISHED : Проект завершён
+
+CREATED - -> RECRUITING : addParticipant(staff, hours)
+RECRUITING - -> RECRUITING : addParticipant(staff, hours)
+RECRUITING - -> ACTIVE : start() [participants > 0]
+ACTIVE - -> SUSPENDED : suspend()
+SUSPENDED - -> ACTIVE : resume()
+ACTIVE - -> FINISHED : finish()
+SUSPENDED - -> FINISHED : finish()
+FINISHED - -> [*]
+
+note left of RECRUITING
+  start() запрещён, если
+  в проекте нет участников:
+  IllegalStateException.
+end note
+
+note bottom of FINISHED
+  addParticipant() разрешён только
+  в состояниях CREATED и RECRUITING.
+end note
+
+@enduml
+
+PlantUML version 1.2020.02(Sun Mar 01 13:22:07 MSK 2020)
+(GPL source distribution)
+Java Runtime: OpenJDK Runtime Environment
+JVM: OpenJDK 64-Bit Server VM
+Java Version: 17.0.21.1+2-1-24.04.1-Ubuntu
+Operating System: Linux
+Default Encoding: UTF-8
+Language: en
+Country: US
+--></g></svg>

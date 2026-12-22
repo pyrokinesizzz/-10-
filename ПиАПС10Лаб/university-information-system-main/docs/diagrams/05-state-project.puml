@@ -1,0 +1,46 @@
+@startuml 05-state-project
+' Диаграмма состояний для UC9
+' «Управлять жизненным циклом проекта».
+' Переходы помечены вызовами существующих методов.
+title UC9 «Управлять жизненным циклом проекта» — диаграмма состояний
+
+skinparam dpi 160
+skinparam defaultFontName "DejaVu Sans"
+skinparam shadowing false
+skinparam state {
+  BackgroundColor #EAF2FB
+  BorderColor #4A6FA5
+  ArrowColor #4A6FA5
+}
+
+[*] --> CREATED : createProject(name, startDate, endDate)
+
+CREATED : Проект создан
+CREATED : участников нет
+
+RECRUITING : Идёт набор участников
+ACTIVE : Проект выполняется
+SUSPENDED : Проект приостановлен
+FINISHED : Проект завершён
+
+CREATED --> RECRUITING : addParticipant(staff, hours)
+RECRUITING --> RECRUITING : addParticipant(staff, hours)
+RECRUITING --> ACTIVE : start() [participants > 0]
+ACTIVE --> SUSPENDED : suspend()
+SUSPENDED --> ACTIVE : resume()
+ACTIVE --> FINISHED : finish()
+SUSPENDED --> FINISHED : finish()
+FINISHED --> [*]
+
+note left of RECRUITING
+  start() запрещён, если
+  в проекте нет участников:
+  IllegalStateException.
+end note
+
+note bottom of FINISHED
+  addParticipant() разрешён только
+  в состояниях CREATED и RECRUITING.
+end note
+
+@enduml
